@@ -1,0 +1,63 @@
+#添加模板测试用例
+add_field_templates_case:
+  - title: "模板添加成功"
+    item: 0
+    name: ""
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - title: "模板名称为空"
+    item: 1
+    name: ""
+    expected:
+      code: 1001
+      error_msg: "模板名称不能为空"
+
+  - title: "模板名称超过30个字符"
+    item: 2
+    name: "模板名称超过30个字符模板名称超过30个字符模板名称超过30个字符"
+    expected:
+      code: 1001
+      error_msg: "模板名称不能超过30个字符"
+
+  - title: "模板编辑成功"
+    item: 3
+    id:
+    name: "模板编辑成功"
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - title: "模板id不存在"
+    item: 4
+    id: 11111111
+    name: "模板id不存在"
+    expected:
+      code: 3003
+      error_msg: "字段模板不存在"
+
+  - title: "模板名称为空"
+    item: 5
+    id:
+    name: ""
+    expected:
+      code: 1001
+      error_msg: "模板名称不能为空"
+
+  - title: "模板名称超过30个字符"
+    item: 6
+    id:
+    name: "模板名称超过30个字符模板名称超过30个字符模板名称超过30个字符"
+    expected:
+      code: 1001
+      error_msg: "模板名称不能超过30个字符"
+
+  - title: "字段名称添加"
+    item: 7
+    id:
+    fields: ""
+    expected:
+      code: 0
+      success_msg: "成功"
+

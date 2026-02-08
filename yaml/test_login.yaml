@@ -1,0 +1,15 @@
+#登录测试用例
+login_cases:
+  - name: "管理员登录成功"
+    account: "admin"
+    password: "7dca5c1c325a964fcfeeab8c60c644c5"
+    expected:
+      code: 0
+      token_path: "$.data.token"
+
+  - name: "密码为空"
+    account: "admin"
+    password: ""
+    expected:
+      code: 1001
+      error_msg: "密码不能为空"

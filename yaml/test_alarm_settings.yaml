@@ -1,0 +1,81 @@
+# 报警通知设置编辑测试用例
+alarm_settings_case:
+  # 正常测试用例
+  - name: "编辑报警通知设置_全部开启"
+    id: "1"
+    alarmVoice: true
+    emailNoti: true
+    popupWindow: true
+    smsNoti: true
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - name: "编辑报警通知设置_全部关闭"
+    id: "1"
+    alarmVoice: false
+    emailNoti: false
+    popupWindow: false
+    smsNoti: false
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - name: "编辑报警通知设置_部分开启"
+    id: "1"
+    alarmVoice: true
+    emailNoti: false
+    popupWindow: true
+    smsNoti: false
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  # 异常测试用例
+  - name: "编辑报警通知设置_缺少alarmVoice参数"
+    id: "1"
+    emailNoti: true
+    popupWindow: true
+    smsNoti: true
+    expected:
+      code: 1001
+      error_msg: "是否有报警声音参数不能为空"
+
+  - name: "编辑报警通知设置_缺少emailNoti参数"
+    id: "1"
+    alarmVoice: true
+    popupWindow: true
+    smsNoti: true
+    expected:
+      code: 1001
+      error_msg: "是否邮箱通知参数不能为空"
+
+  - name: "编辑报警通知设置_缺少popupWindow参数"
+    id: "1"
+    alarmVoice: true
+    emailNoti: true
+    smsNoti: true
+    expected:
+      code: 1001
+      error_msg: "是否有弹窗参数不能为空"
+
+  - name: "编辑报警通知设置_缺少smsNoti参数"
+    id: "1"
+    alarmVoice: true
+    emailNoti: true
+    popupWindow: true
+    expected:
+      code: 1001
+      error_msg: "是否短信通知参数不能为空"
+
+  - name: "编辑报警通知设置_ID不存在"
+    id: "99999"
+    alarmVoice: true
+    emailNoti: true
+    popupWindow: true
+    smsNoti: true
+    expected:
+      code: 1001
+      error_msg: "报警通知设置不存在"
+
+

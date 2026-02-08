@@ -1,0 +1,38 @@
+#报平安信息增删改查
+ok_info_manager_case:
+  - title: "关键词搜索成功"
+    item: 0
+    addr: "1001"
+    page: ""
+    pageSize: ""
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - title: "关键词匹配记录为0"
+    item: 1
+    addr: "1111111111"
+    page: ""
+    pageSize: ""
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - title: "设备历史报警信息查询"
+    item: 2
+    addr: "1002"
+    page: ""
+    pageSize: ""
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - title: "设备信息批量正确处理"
+    item: 3
+    alarmTypes: "SOS"
+    handleResult: "设备信息批量单类别处理"
+    expected:
+      code: 0
+      success_msg: "成功"
+
+

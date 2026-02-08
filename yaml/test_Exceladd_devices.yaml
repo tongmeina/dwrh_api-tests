@@ -1,0 +1,9 @@
+add_device_excel_case:
+  - name: "Excel批量添加"
+    type: "POSITIONING"
+    importFile: ""
+    expected:
+      code: 0
+      message: ""
+
+

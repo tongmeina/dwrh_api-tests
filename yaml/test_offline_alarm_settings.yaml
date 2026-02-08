@@ -1,0 +1,81 @@
+# 离线报警设置更新测试用例
+offline_alarm_settings_case:
+  # 正常测试用例
+  - name: "更新离线报警设置_开启报警_默认间隔30分钟"
+    id: 1
+    createAlarm: true
+    interval: 30
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - name: "更新离线报警设置_开启报警_最小间隔1分钟"
+    id: 1
+    createAlarm: true
+    interval: 1
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - name: "更新离线报警设置_开启报警_最大间隔300分钟"
+    id: 1
+    createAlarm: true
+    interval: 300
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - name: "更新离线报警设置_关闭报警_默认间隔30分钟"
+    id: 1
+    createAlarm: false
+    interval: 30
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  - name: "更新离线报警设置_关闭报警_间隔60分钟"
+    id: 1
+    createAlarm: false
+    interval: 60
+    expected:
+      code: 0
+      success_msg: "成功"
+
+  # 异常测试用例
+  - name: "更新离线报警设置_缺少createAlarm参数"
+    id: 1
+    interval: 30
+    expected:
+      code: 1001
+      error_msg: "是否生成离线报警,参数不能为空"
+
+  - name: "更新离线报警设置_缺少interval参数"
+    id: 1
+    createAlarm: true
+    expected:
+      code: 999
+      error_msg: "失败"
+
+  - name: "更新离线报警设置_interval小于最小值"
+    id: 1
+    createAlarm: true
+    interval: 0
+    expected:
+      code: 1001
+      error_msg: "离线间隔取值范围[1,300]"
+
+  - name: "更新离线报警设置_interval大于最大值"
+    id: 1
+    createAlarm: true
+    interval: 301
+    expected:
+      code: 1001
+      error_msg: "离线间隔取值范围[1,300]"
+
+  - name: "更新离线报警设置_ID不存在"
+    id: 99999
+    createAlarm: true
+    interval: 30
+    expected:
+      code: 1001
+      error_msg: "离线报警设置不存在"

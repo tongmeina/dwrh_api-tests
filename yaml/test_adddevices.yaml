@@ -1,0 +1,216 @@
+add_device_case:
+  - name: "设备添加成功_北三车载"
+    addr: "1001"
+    remark: "北三车载"
+    groupId: "1"
+    terminalType: "PD22"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { colorCodeId: 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 0
+      message: "北三车载添加成功"
+
+  - name: "设备添加成功_北三手持机"
+    addr: "1001"
+    remark: "北三手持机"
+    groupId: "1"
+    terminalType: "PD20"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 0
+      message: "北三手持机添加成功"
+
+  - name: "设备添加成功_北三盒子"
+    addr: "1001"
+    remark: "北三盒子"
+    groupId: "1"
+    terminalType: "PD18"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 0
+      message: "北三盒子添加成功"
+
+  - name: "设备添加成功_北斗设备"
+    addr: "1001"
+    remark: "北斗设备"
+    groupId: "1"
+    terminalType: "OTHER"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 0
+      message: "北斗设备添加成功"
+
+  - name: "设备添加成功_808设备"
+    addr: "1001"
+    remark: "808设备"
+    groupId: "1"
+    terminalType: "T808"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 0
+      message: "808设备添加成功"
+
+  - name: "设备添加成功_PN06"
+    addr: "1001"
+    remark: "PN06"
+    groupId: "1"
+    terminalType: "PN06"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 0
+      message: "PN06设备添加成功"
+
+  - name: "设备添加成功_PN07"
+    addr: "1001"
+    remark: "PN07"
+    groupId: "1"
+    terminalType: "PN07"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 0
+      message: "PN07设备添加成功"
+
+  - name: "设备添加成功_公网设备"
+    addr: "1001"
+    remark: "公网设备"
+    groupId: "1"
+    terminalType: "PUBLIC_NETWORK_VOICE"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 0
+      message: "公网设备添加成功"
+
+  - name: "设备添加成功_国标设备"
+    addr: "1001"
+    remark: "国标设备"
+    groupId: "1"
+    terminalType: "GB"
+    useScope: "GB"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 0
+      message: "公网设备添加成功"
+
+  - name: "设备添加失败_卡号/账号为空"
+    addr: ""
+    remark: "北三车载"
+    groupId: "1"
+    terminalType: "PD22"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 1001
+      error_msg: "设备卡号/账号不能为空"
+
+  - name: "设备添加失败_备注不能大于15个字符"
+    addr: ""
+    remark: "北三车载-备注不能大于15个字符备注不能大于15个字符备注不能大于15个字符备注不能大于15个字符备注不能大于15个字符"
+    groupId: "1"
+    terminalType: "PD22"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 1001
+      error_msg: "备注不能大于15个字符"
+      
+  - name: "设备添加失败_设备已存在"
+    addr: ""
+    remark: "北三车载"
+    groupId: "1"
+    terminalType: "PD22"
+    useScope: "PERSONNEL"
+    fromAddr: ""
+    trackColor: "#141323"
+    trackSize: 5
+    editTitle: "编辑"
+    groupCallNumber: ""
+    ipAddress: ""
+    gatewayParam: { "colorCodeId": 1, "gid": 0, "radioRcvChn": "", "radioSndChn": "", "radioPower": 0, "rxCss": "", "txCss": "", "width": 0 }
+    fieldJson: ""
+    expected:
+      code: 1001
+      error_msg: "设备已存在"
